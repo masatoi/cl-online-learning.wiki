@@ -1,0 +1,1 @@
+When cl-online-learning is installed using roswell, you will have `clol-train` and `clol-predict` files in `~/.roswell/bin`.
