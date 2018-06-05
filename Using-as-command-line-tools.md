@@ -1,7 +1,7 @@
 When cl-online-learning is installed with [roswell](https://github.com/roswell/roswell), you will have `clol-train` and `clol-predict` files in `~/.roswell/bin/`. These usage are similar to the [libsvm](https://www.csie.ntu.edu.tw/~cjlin/libsvm/index.html)'s commands.
 
 ## Usage of clol-train
-`clol-train` command receives a `training-set-file` and several options, and then generates a `model-file`. The dataset file is in libsvm data format. ([More details for data format](https://stats.stackexchange.com/questions/61328/libsvm-data-format))
+`clol-train` command receives a `training-set-file` and several options, and then generates a `model-file`. The dataset file is in libsvm data format ([More details for data format](https://stats.stackexchange.com/questions/61328/libsvm-data-format)).
 ```
 clol-train [options] training-set-file model-file
 
@@ -31,7 +31,8 @@ clol-predict test-set-file model-file output-file
 ```
 ## Examples
 ### binary classification using AROW
-Dataset:[a1a](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html#a1a)
+- Dataset:[a1a](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html#a1a)
+- AROW, gamma=10.0
 ```
 clol-train a1a a1a.model
 clol-predict a1a.t a1a.model a1a.out
@@ -39,7 +40,8 @@ clol-predict a1a.t a1a.model a1a.out
 Accuracy: 84.461815%, Correct: 26146, Total: 30956
 ```
 ### multiclass  classification using SCW-I
-Dataset:[mnist](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)
+- Dataset:[mnist](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)
+- SCW-I, one-vs-one, eta=0.9, c=0.1
 ```
 clol-train mnist.scale mnist.scale.model -type 2 -mtype 1 -eta 0.9 -c 0.1 -n-epoch 10
 clol-predict mnist.scale.t mnist.scale.model mnist.scale.out
