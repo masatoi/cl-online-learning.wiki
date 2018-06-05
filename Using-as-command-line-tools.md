@@ -31,4 +31,20 @@ clol-predict test-set-file model-file output-file
 ```
 ## Examples
 ### binary classification using AROW
+Dataset:[a1a](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html#a1a)
+```
+clol-train a1a a1a.model
+clol-predict a1a.t a1a.model a1a.out
+
+Loading dataset
+Accuracy: 84.461815%, Correct: 26146, Total: 30956
+```
 ### multiclass  classification using SCW-I
+Dataset:[mnist](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)
+```
+clol-train mnist.scale mnist.scale.model -type 2 -mtype 1 -eta 0.9 -c 0.1 -n-epoch 10
+clol-predict mnist.scale.t mnist.scale.model mnist.scale.out
+
+Loading dataset
+Accuracy: 94.36%, Correct: 9436, Total: 10000
+```
