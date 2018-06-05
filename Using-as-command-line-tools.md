@@ -1,7 +1,7 @@
 When cl-online-learning is installed with [roswell](https://github.com/roswell/roswell), you will have `clol-train` and `clol-predict` files in `~/.roswell/bin/`. These usage are similar to the [libsvm](https://www.csie.ntu.edu.tw/~cjlin/libsvm/index.html)'s commands.
 
 ## Usage of clol-train
-`clol-train` command receives a `training-set-file` and several options, and then generates a `model-file`.
+`clol-train` command receives a `training-set-file` and several options, and then generates a `model-file`. The dataset file is in libsvm data format. ([More details](https://stats.stackexchange.com/questions/61328/libsvm-data-format))
 ```
 clol-train [options] training-set-file model-file
 
