@@ -48,8 +48,8 @@ Accuracy: 84.461815%, Correct: 26146, Total: 30956
 - Dataset: [mnist](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html#mnist)
 - SCW-I, one-vs-one, eta=0.9, c=0.1
 ```
-clol-train mnist.scale mnist.scale.model -type 2 -mtype 1 -eta 0.9 -c 0.1 -n-epoch 10
-clol-predict mnist.scale.t mnist.scale.model mnist.scale.out
+clol-train mnist.scale mnist.model -type 2 -mtype 1 -eta 0.9 -c 0.1 -n-epoch 10
+clol-predict mnist.scale.t mnist.model mnist.out
 
 Accuracy: 94.36%, Correct: 9436, Total: 10000
 ```
